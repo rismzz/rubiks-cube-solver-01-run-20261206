@@ -58,3 +58,8 @@ Entri ini unggul **+112.726** di atas baseline pada practice set.
 Bundle transkrip: **belum — dibuat agen utama**.
 
 ## SIAP SUBMIT — menunggu agen utama
+
+## SUBMITTED — 2026-12-06 ~08:4x WIB (main agent)
+- Submission 01a248e1-4855-709f-9547-5c99746254f2, stage submitted (accepted for checking).
+- Bundle v1 sha256 59ec5221, kit check 15/15 (reproduces 78.7%, priced 6 rows). Sessions: builder 63c07ffd + coordinator 6736d3f0.
+- Commit HEAD a0e8eab = remote HEAD.
