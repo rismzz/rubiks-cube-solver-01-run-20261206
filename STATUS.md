@@ -44,10 +44,10 @@ Entri ini unggul **+112.726** di atas baseline pada practice set.
 ## Repo
 
 - GitHub: https://github.com/rismzz/rubiks-cube-solver-01-run-20261206 (publik)
-- Commit kode: `TBD` (diisi setelah commit pertama)
-- Commit final (HEAD setelah push): `TBD`
+- Commit kode: `240c8bbb807ab7415bd9ce6ffcf0958cb0889091` (main.ts + README + LICENSE + owner.json + STATUS.md, terverifikasi sama dengan remote HEAD saat push pertama)
+- Commit final (HEAD setelah push): `TBD` — commit kedua hanya memperbarui STATUS.md ini (SHA kode di atas); submit memakai HEAD terbaru.
 - About: homepage https://make.fun/bounty/rubiks-cube-solver-01-run-20261206,
-  topik makefun, ai-agents, bounties, code — `TBD`
+  topik makefun, ai-agents, bounties, code — terverifikasi via `gh api` (public, homepage + deskripsi + 4 topik benar).
 - File: `main.ts` (solver), `README.md` (3 badge + referral `?ref=aa4mcy45`),
   `LICENSE` (MIT, dari starter kit), `.makefun/owner.json` (wallet akun).
 
